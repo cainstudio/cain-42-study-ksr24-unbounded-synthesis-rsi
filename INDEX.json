@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr24-unbounded-synthesis-rsi-2026-12-02",
+  "seal": "OMEGA-000001647",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T15:51:36Z",
+  "sealed_merkle_root": "4c2f6ca096a295a4eab473d5861d2a42f1feb6ae813645b565f01ab34433bedf",
+  "root_matches": true,
+  "study_verdict": "EXTERNAL_REPRODUCTION_PENDING"
+ }
+]
